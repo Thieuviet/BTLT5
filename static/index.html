@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Phân tích cảm xúc tiếng Việt</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/ui.js" defer></script>
+  <script src="/batch.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>VietSense <small>PHÂN TÍCH CẢM XÚC</small></span></div>
+    <div class="topbar-meta"><span class="local-badge"><i></i> Xử lý trên máy này</span><a href="/mau.csv" download>Tải tệp mẫu</a></div>
+  </div>
+</header>
+<div class="app-shell wrap">
+  <aside class="sidebar">
+    <p class="nav-heading">KHÔNG GIAN LÀM VIỆC</p>
+    <nav class="tabs" aria-label="Chức năng">
+      <button type="button" class="nav-item" data-panel="overview" aria-pressed="true"><span aria-hidden="true">⌂</span> Tổng quan</button>
+      <button type="button" class="nav-item" data-panel="single" aria-pressed="false"><span aria-hidden="true">✎</span> Bình luận lẻ</button>
+      <button type="button" class="nav-item" data-panel="batch" aria-pressed="false"><span aria-hidden="true">▤</span> Phân tích tệp</button>
+      <button type="button" class="nav-item" data-panel="history" aria-pressed="false"><span aria-hidden="true">◷</span> Lịch sử phiên</button>
+      <button type="button" class="nav-item" data-panel="evaluation" aria-pressed="false"><span aria-hidden="true">▥</span> Hiệu năng mô hình</button>
+    </nav>
+    <section class="privacy-card">
+      <span class="privacy-icon" aria-hidden="true">✓</span>
+      <strong>Dữ liệu của bạn</strong>
+      <p>Tệp và lịch sử chỉ được giữ trong phiên trình duyệt hiện tại. Không lưu lịch sử sau khi tải lại trang.</p>
+    </section>
+  </aside>
+
+  <main class="content">
+    <section id="overview" class="panel">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">PHÂN TÍCH NGÔN NGỮ TIẾNG VIỆT</p>
+          <h1>Hiểu cảm xúc,<br>ra quyết định tốt hơn.</h1>
+          <p class="hero-copy">Khám phá sắc thái trong bình luận, phản hồi và đánh giá chỉ trong vài giây.</p>
+          <div class="actions">
+            <button type="button" class="primary" id="go-batch">Bắt đầu với tệp <span aria-hidden="true">→</span></button>
+            <button type="button" class="hero-secondary" id="go-single">Thử một bình luận</button>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="sentiment-orb"><span>☺</span><small>cảm xúc</small></div>
+          <span class="float-tag tag-positive">Tích cực</span><span class="float-tag tag-neutral">Trung tính</span><span class="float-tag tag-negative">Tiêu cực</span>
+        </div>
+      </div>
+      <div class="section-heading">
+        <div><p class="eyebrow">TỔNG QUAN MÔ HÌNH</p><h2>Sẵn sàng phân tích</h2></div>
+        <button type="button" class="text-button" data-panel="evaluation">Xem báo cáo mô hình →</button>
+      </div>
+      <div id="overview-metrics" class="metrics" role="status"><div class="metric"><span>Trạng thái</span><strong>Đang tải…</strong></div></div>
+      <div class="overview-grid">
+        <article class="card feature-card">
+          <span class="feature-icon blue-icon" aria-hidden="true">▤</span><div><h3>Phân tích hàng loạt</h3><p>Tải CSV, Excel, JSON hoặc văn bản; lọc kết quả và tải CSV để tiếp tục xử lý.</p><button type="button" class="text-button" id="overview-batch">Chọn tệp →</button></div>
+        </article>
+        <article class="card feature-card">
+          <span class="feature-icon green-icon" aria-hidden="true">✎</span><div><h3>Rà soát và hiệu chỉnh</h3><p>Đánh dấu kết quả cần xem lại, chỉnh nhãn ngay trên bảng và xuất kết quả đã hiệu chỉnh.</p><button type="button" class="text-button" id="overview-review">Mở phân tích →</button></div>
+        </article>
+      </div>
+      <div class="notice"><strong>Lưu ý về dự đoán</strong><span>Điểm mô hình và nhãn dự đoán chỉ mang tính tham khảo. Câu mỉa mai, ngữ cảnh thiếu hoặc chủ đề mới có thể làm kết quả chưa chính xác.</span></div>
+    </section>
+
+    <section id="single" class="panel" hidden>
+      <div class="page-heading"><div><p class="eyebrow">PHÂN TÍCH NHANH</p><h1>Một bình luận</h1><p>Nhập nội dung để phân loại sắc thái cảm xúc.</p></div></div>
+      <div class="grid single-grid">
+        <form class="card" id="single-form">
+          <h2>Nội dung bình luận</h2>
+          <label for="text">Văn bản tiếng Việt</label>
+          <textarea id="text" rows="8" maxlength="10000" required placeholder="Ví dụ: Giảng viên giải thích rất dễ hiểu và nhiệt tình."></textarea>
+          <div class="input-footer"><span id="char-count">0 / 10.000 ký tự</span><button class="text-button" type="button" id="example">Điền câu mẫu</button></div>
+          <div class="actions"><button class="primary" type="submit">Phân tích cảm xúc <span aria-hidden="true">→</span></button></div>
+          <p class="error" id="single-error" role="alert"></p>
+        </form>
+        <article class="card result">
+          <div class="result-icon" aria-hidden="true">✦</div><p class="eyebrow">KẾT QUẢ</p><h2>Dự đoán cảm xúc</h2>
+          <p id="single-result" role="status">Kết quả sẽ xuất hiện ở đây sau khi phân tích.</p>
+          <button class="secondary" type="button" id="explain-button" hidden>Vì sao mô hình chọn nhãn này?</button>
+          <div id="explanation" class="evidence-box" hidden></div>
+          <details id="normalized-box" hidden><summary>Xem văn bản sau chuẩn hóa</summary><p id="normalized"></p></details>
+          <p class="muted result-hint">Dự đoán tự động có thể cần được kiểm tra bởi con người.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="batch" class="panel" hidden>
+      <div class="page-heading"><div><p class="eyebrow">PHÂN TÍCH HÀNG LOẠT</p><h1>Phân tích tệp</h1><p>Tải dữ liệu, kiểm tra bản xem trước rồi chọn cột cần phân tích.</p></div><a class="secondary-link" href="/mau.csv" download>Tải CSV mẫu</a></div>
+      <form class="card" id="batch-form">
+        <div class="card-heading"><div><span class="step-number">01</span><div><h2>Chọn dữ liệu</h2><p class="muted">CSV, TSV, XLSX, TXT, JSON, JSONL · Tối đa 8 MiB và 20.000 dòng.</p></div></div></div>
+        <label class="drop" id="drop-zone"><span class="upload-icon" aria-hidden="true">↑</span><span><strong>Chọn tệp hoặc kéo thả vào đây</strong><small>Hỗ trợ .csv, .tsv, .xlsx, .txt, .json, .jsonl</small></span><input type="file" id="filename" accept=".csv,.tsv,.xlsx,.txt,.json,.jsonl,.ndjson"></label>
+        <p id="import-status" class="muted" role="status"></p>
+        <details class="advanced-settings">
+          <summary>Tùy chọn đọc tệp</summary>
+          <div class="settings">
+            <label>Bảng mã<select id="encoding"><option value="auto">Tự nhận diện UTF-8 / UTF-16 BOM</option><option value="utf-8-sig">UTF-8</option><option value="utf-16">UTF-16 có BOM</option><option value="cp1258">Windows-1258</option><option value="cp1252">Windows-1252</option></select></label>
+            <label>Dấu phân cách<select id="separator"><option value="auto">Tự nhận diện</option><option value="comma">Dấu phẩy</option><option value="semicolon">Dấu chấm phẩy</option><option value="tab">Tab</option><option value="pipe">Dấu |</option></select></label>
+            <label>Dòng tiêu đề<input id="header" type="number" value="1" min="0" max="30"><small>Nhập 0 nếu tệp không có tiêu đề.</small></label>
+          </div>
+          <button class="secondary" type="button" id="reload" disabled>Đọc lại tệp</button>
+        </details>
+        <div id="inspect" hidden>
+          <hr>
+          <div class="card-heading"><div><span class="step-number">02</span><div><h2>Kiểm tra và chọn cột</h2><p class="muted">Xác nhận dữ liệu trước khi chạy phân tích.</p></div></div></div>
+          <div class="settings">
+            <label id="sheet-label" hidden>Trang tính<select id="sheet"></select></label>
+            <label>Cột bình luận<select id="column"></select></label>
+            <label>Cột nhãn tham chiếu<select id="gold"></select><small>Chọn nếu tệp có nhãn cảm xúc đã được kiểm chứng.</small></label>
+            <label>Cột phân nhóm<select id="group"></select><small>Ví dụ: số sao, danh mục hoặc nguồn.</small></label>
+          </div>
+          <p id="preview-note" class="muted"></p><div id="input-preview" class="scroll"></div>
+          <div class="actions"><button class="primary" id="run-batch" type="submit">Phân tích dữ liệu <span aria-hidden="true">→</span></button></div>
+        </div>
+        <p class="error" id="batch-error" role="alert"></p>
+      </form>
+      <div id="batch-results" hidden>
+        <article class="card">
+          <div class="section-heading"><div><p class="eyebrow">KẾT QUẢ PHÂN TÍCH</p><h2>Tổng quan</h2><p id="result-file" class="muted"></p></div><div class="actions"><button id="print-report" class="secondary" type="button">In / Lưu PDF</button><button id="download" class="secondary" type="button">Tải CSV toàn bộ</button></div></div>
+          <div id="batch-summary" class="metrics" role="status"></div>
+          <div class="grid chart-grid"><section><h3>Phân bố cảm xúc</h3><div id="distribution"></div></section><section><h3>Độ dài bình luận</h3><div id="length-chart"></div></section></div>
+          <p class="muted">“Cần xem lại” là tín hiệu ưu tiên rà soát, không phải xác suất dự đoán sai.</p>
+          <section id="group-results" hidden><h3>Cảm xúc theo nhóm</h3><p id="group-note" class="muted"></p><div id="group-table" class="scroll"></div></section>
+          <section id="reference" hidden><h3>Đánh giá trên nhãn tham chiếu</h3><p id="reference-note"></p><div id="reference-metrics" class="metrics"></div><h3>Chỉ số theo nhãn</h3><div id="reference-table" class="scroll"></div><h3>Ma trận nhầm lẫn</h3><div id="confusion-table" class="scroll"></div></section>
+        </article>
+        <article class="card">
+          <div class="section-heading"><div><p class="eyebrow">RÀ SOÁT KẾT QUẢ</p><h2>Chi tiết từng dòng</h2></div></div>
+          <p class="muted">Có thể đổi nhãn cuối cùng ở từng dòng. Nhãn gốc của mô hình vẫn được giữ riêng trong CSV.</p>
+          <div class="settings">
+            <label>Tìm trong bình luận<input id="search" type="search" placeholder="Nhập từ khóa"></label>
+            <label>Lọc theo nhãn cuối cùng<select id="label-filter"><option value="">Tất cả nhãn</option><option value="positive">Tích cực</option><option value="neutral">Trung tính</option><option value="negative">Tiêu cực</option></select></label>
+            <label>Lọc theo trạng thái<select id="status-filter"><option value="">Tất cả trạng thái</option><option value="review">Cần xem lại</option><option value="skip">Bỏ qua</option><option value="mismatch">Khác nhãn tham chiếu</option></select></label>
+          </div>
+          <div class="bulk-edit">
+            <label for="bulk-label">Sửa nhãn cho kết quả đang lọc<select id="bulk-label"><option value="">Chọn nhãn để áp dụng</option><option value="__model__">Khôi phục nhãn dự đoán</option><option value="positive">Tích cực</option><option value="neutral">Trung tính</option><option value="negative">Tiêu cực</option></select></label>
+            <button id="apply-bulk" class="secondary" type="button" disabled>Áp dụng cho 0 dòng</button>
+          </div>
+          <div class="actions export-actions"><button id="download-filtered" class="secondary" type="button">Tải CSV theo bộ lọc</button><button id="download-corrected" class="secondary" type="button">Tải CSV nhãn đã hiệu chỉnh</button></div>
+          <p id="preview-info" class="muted" role="status"></p><div id="output-table" class="scroll"></div>
+          <div class="actions pager"><button id="previous" class="secondary" type="button">← Trang trước</button><button id="next" class="secondary" type="button">Trang sau →</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="history" class="panel" hidden>
+      <div class="page-heading"><div><p class="eyebrow">PHIÊN HIỆN TẠI</p><h1>Lịch sử phân tích</h1><p>Các kết quả chỉ được giữ tạm trong bộ nhớ của trang này.</p></div><button type="button" class="secondary" id="clear-history">Xóa lịch sử</button></div>
+      <div id="history-list" class="history-list"></div>
+      <p id="history-empty" class="empty-state">Chưa có phân tích nào trong phiên này. Kết quả mới sẽ xuất hiện tại đây.</p>
+      <p class="muted privacy-note">Lịch sử tối đa 5 lần phân tích gần nhất. Tải lại hoặc đóng trang sẽ xóa lịch sử và các nhãn đã hiệu chỉnh.</p>
+    </section>
+
+    <section id="evaluation" class="panel" hidden>
+      <div class="page-heading"><div><p class="eyebrow">ĐÁNH GIÁ VÀ GIỚI HẠN</p><h1>Hiệu năng mô hình</h1><p>Kết quả kiểm thử giúp hiểu khả năng và giới hạn của mô hình.</p></div></div>
+      <article class="card">
+        <p id="model-name" class="muted" role="status">Đang đọc kết quả huấn luyện…</p>
+        <div id="test-metrics" class="metrics"></div><div id="evaluation-tables"></div>
+        <div class="notice"><strong>Diễn giải thận trọng</strong><span>Điểm kiểm thử là kết quả trên bộ dữ liệu có sẵn; không đảm bảo tương đương trên mọi lĩnh vực. Nhãn trung tính thường khó phân biệt.</span></div>
+      </article>
+    </section>
+  </main>
+</div>
+</body>
+</html>

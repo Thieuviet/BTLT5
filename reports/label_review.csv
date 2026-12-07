@@ -1,0 +1,91 @@
+﻿text,label,source,split,manual_check,corrected_label,review_note
+theo em doubledot đừng bắt buộc sinh viên phải lên lớp đầy đủ .,negative,UIT-VSFC,train,Giữ nhãn tạm thời,,
+Bt k đejp.,negative,Vietnamese-SA-dataset,valid,Giữ nhãn tạm thời,,
+Hàng size cũng k đều nhau.,negative,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+Các hoạt động sinh viên thiếu tính sáng tạo và cần cải thiện hơn.,negative,Vietnamese-SA-dataset,test,Giữ nhãn tạm thời,,
+Hok giống như hình một chút nào:).,negative,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+chất tệ,negative,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+Mình mua vàng đen lại gửi cho mình đỏ đen.,negative,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+Ko vừa.,negative,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+Tạm ổn so với giá 😊😊😊.,negative,Vietnamese-SA-dataset,train,Đề xuất xem lại,neutral,"Tạm ổn so với giá, mức đánh giá trung tính."
+"cần có thêm lớp training cho các bạn yếu , mất căn bản .",negative,UIT-VSFC,train,Giữ nhãn tạm thời,,
+"điều này thật là "" ảo "" vì không sinh viên nào làm điều đó .",negative,UIT-VSFC,valid,Giữ nhãn tạm thời,,
+Cẩn thận khi đặt hàng shop này.,negative,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+cần cho sinh viên làm hoạt động nhóm nhiều hơn và mở rộng nâng cao kiến thức cho sinh viên nhiều hơn nữa .,negative,UIT-VSFC,train,Giữ nhãn tạm thời,,
+Người bạn thân của tôi thường xuyên ghen tỵ và thay đổi khi có người khác gần tôi.,negative,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+nâng cấp phòng thực hành .,negative,UIT-VSFC,train,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+Thiếu sự hỗ trợ về kỹ năng của sinh viên.,negative,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+bạn nào khá thì có thể áp dụng công thức vào bài tập cả lớp chưa đến 30% còn thực sự hiểu môn học thì rất ít người hiểu .,negative,UIT-VSFC,train,Giữ nhãn tạm thời,,
+giảng viên đến lớp sớm hơn .,negative,UIT-VSFC,test,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+đề thi quá dài không phù hợp với lượng thời gian thi .,negative,UIT-VSFC,train,Giữ nhãn tạm thời,,
+Cách giảng dạy của giảng viên này rất cứng nhắc và khó hiểu.,negative,Vietnamese-SA-dataset,valid,Giữ nhãn tạm thời,,
+Tôi thấy rằng trường tôi không đạt được tiêu chuẩn về cơ sở vật chất và không gây được ấn tượng tích cực cho tôi.,negative,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+Tôi không thích giảng viên này vì cách làm việc thiếu trách nhiệm.,negative,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+nên tăng thêm nhiều thời gian thực hành vì môn game khó mà chỉ thực hành có 3 buổi thì không đủ để sinh viên có thể hiểu hết vấn đề .,negative,UIT-VSFC,test,Giữ nhãn tạm thời,,
+Màu tối hơn hình.,negative,Vietnamese-SA-dataset,train,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+"Chất vải thun đơn giản, mỏng.",negative,Vietnamese-SA-dataset,train,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+Sinh viên này luôn ở đây để khiến người khác cảm thấy không thoải mái và dac dịch.,negative,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+tăng thêm giờ học ngoại khoá .,negative,UIT-VSFC,train,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+"Chất lượng rất ""cùi nhầy"".",negative,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+chưa giúp sinh viên có thể làm việc nhóm với nhau .,negative,UIT-VSFC,train,Giữ nhãn tạm thời,,
+Anh ta nhìn thường tôi chỉ vì tôi không giỏi như anh ấy.,negative,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+Trường cần tăng cường thêm thông tin về các cơ hội việc làm cho sinh viên sau khi ra trường.,neutral,Vietnamese-SA-dataset,train,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+"Thời gian giao hàng nhanh. dáng áo ok nhưng nhão, chạm đâu cũng bj rút sợi.",neutral,Vietnamese-SA-dataset,train,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+Mặc zo thì cũng tạm được bản to nên hơi khó chịu .,neutral,Vietnamese-SA-dataset,train,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+"The curriculum is diverse and inclusive, embracing different cultures and backgrounds.",neutral,Vietnamese-SA-dataset,train,Đề xuất xem lại,,Bình luận tiếng Anh. Kiểm tra lại phạm vi dữ liệu tiếng Việt.
+Lên tone nhẹ.,neutral,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+Giảng viên này tận dụng tốt các công nghệ hiện đại để giúp sinh viên dễ dàng tiếp thu.,neutral,Vietnamese-SA-dataset,train,Đề xuất xem lại,positive,Khen giảng viên dùng công nghệ hiệu quả.
+Shop ổn nhưng chưa hoàn hảo.,neutral,Vietnamese-SA-dataset,train,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+Phòng máy tính của trường được trang bị đầy đủ thiết bị để học tập và nghiên cứu.,neutral,Vietnamese-SA-dataset,train,Đề xuất xem lại,positive,Đánh giá thuận lợi về mức độ đầy đủ của thiết bị.
+"Chưa dùng voucher chưa biết thế nào, thường đi ăn thanh toán trực tiếp thì rất ok.",neutral,Vietnamese-SA-dataset,train,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+Chảo nhìn đẹp như hình nhưng dùng bị sát chứ không chống dính.,neutral,Vietnamese-SA-dataset,train,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+quần lót quá mỏng so với tưởng tượng.,neutral,Vietnamese-SA-dataset,train,Đề xuất xem lại,negative,Phàn nàn quần quá mỏng.
+Đẹp nhu hình.,neutral,Vietnamese-SA-dataset,train,Đề xuất xem lại,positive,Khen sản phẩm đẹp như hình.
+Hình mờ.,neutral,Vietnamese-SA-dataset,valid,Đề xuất xem lại,negative,"Phàn nàn hình bị mờ, nếu câu nói về chất lượng hình."
+Thầy giảng dạy rất đoàn kết và tinh thần thầy trò rất tốt.,neutral,Vietnamese-SA-dataset,valid,Đề xuất xem lại,positive,Đánh giá tinh thần thầy trò rất tốt.
+giải bài tập giúp hiểu hơn về bài học .,neutral,UIT-VSFC,train,Đề xuất xem lại,positive,Nêu lợi ích của việc giải bài tập.
+Giảng viên rất thân thiện và tận tâm.,neutral,Vietnamese-SA-dataset,train,Đề xuất xem lại,positive,Khen giảng viên thân thiện và tận tâm.
+Xem kĩ trước khi giao cho khách nha shop 1 bên tay áo chưa được may lại.,neutral,Vietnamese-SA-dataset,valid,Đề xuất xem lại,negative,"Phàn nàn lỗi may, kèm yêu cầu kiểm tra hàng."
+Nhưng hình ảnh in trên túi sản phẩm hơi khác xíu so với hình bên bán đưa.,neutral,Vietnamese-SA-dataset,train,Đề xuất xem lại,negative,Phàn nàn về khác biệt so với hình của người bán.
+Cô ấy cẩn trọng và khéo léo trong các cuộc thảo luận.,neutral,Vietnamese-SA-dataset,train,Đề xuất xem lại,positive,Khen cách ứng xử cẩn trọng và khéo léo.
+"thầy dạy nhiệt tình , tốt nhưng không phù hợp với tôi .",neutral,UIT-VSFC,train,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+"Vỏ ngoài đẹp nhưng ko giữ hương lâu , mới xịt 1 tí là hết mùi liền ,,.",neutral,Vietnamese-SA-dataset,train,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+Tôi cảm thấy giảng viên này sẵn sàng chia sẻ kiến thức và kinh nghiệm cá nhân với sinh viên.,neutral,Vietnamese-SA-dataset,train,Đề xuất xem lại,positive,Khen giảng viên sẵn sàng chia sẻ kiến thức.
+Cậu ấy có tài năng về sáng tạo và thiết kế đồ họa.,neutral,Vietnamese-SA-dataset,train,Đề xuất xem lại,positive,Khen tài năng sáng tạo và thiết kế.
+Áo len ko co dãn mấy (1m62 58kí mặc chật 😂).,neutral,Vietnamese-SA-dataset,train,Đề xuất xem lại,negative,Nêu nhược điểm áo ít co giãn và mặc chật.
+Các tài liệu học tập được cập nhật liên tục để đáp ứng nhu cầu của sinh viên.,neutral,Vietnamese-SA-dataset,train,Đề xuất xem lại,positive,Đánh giá thuận lợi về cập nhật tài liệu.
+"Thật ra mình ngắm nghía cả mấy shop, nhưng quyết định mua ở đây mặc dù giá cao hơn một chút.",neutral,Vietnamese-SA-dataset,train,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+Bạn của tôi có tài năng trong lĩnh vực kinh doanh.,neutral,Vietnamese-SA-dataset,valid,Đề xuất xem lại,positive,Khen tài năng kinh doanh.
+chỉ cần cho bài tập qua web môn học sinh viên sẽ làm .,neutral,UIT-VSFC,test,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+Thầy có phương pháp giảng dạy đa dạng và khác biệt so với các giảng viên khác.,neutral,Vietnamese-SA-dataset,train,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+Thầy cô này không ngừng cập nhật cái mới và giúp học sinh hiểu biết sâu hơn về chuyên môn.,neutral,Vietnamese-SA-dataset,train,Đề xuất xem lại,positive,Nêu tác động tốt của việc cập nhật kiến thức.
+"giảng viên tạo hoạt động cho lớp tốt , nhiệt tình , tiết học thú vị .",positive,UIT-VSFC,train,Giữ nhãn tạm thời,,
+"Giảng viên luôn chuẩn bị giảng dạy kỹ càng, giúp cho sinh viên dễ hiểu và tiếp thu kiến thức.",positive,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+"nhiệt tình , luôn đảm bảo giờ giấc sinh hoạt ở lớp .",positive,UIT-VSFC,train,Giữ nhãn tạm thời,,
+cô rất nhiệt tình chu đáo .,positive,UIT-VSFC,train,Giữ nhãn tạm thời,,
+Đặt 1 cái trước xem vãi vũng ra làm sao... mà ai ngờ đẹp quá.,positive,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+Giảng viên giúp tôi hiểu được những khái niệm phức tạp và từ đó có thể áp dụng vào thực tế công việc.,positive,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+0 h dat hàng.,positive,Vietnamese-SA-dataset,train,Đề xuất xem lại,,Thiếu ngữ cảnh để xác định cảm xúc của câu.
+Đóng gói sản phẩm rất đẹp và chắc chắn Shop phục vụ rất tốt Thời gian giao hàng rất nhanh Phấn mùi hơi đau đầu.,positive,Vietnamese-SA-dataset,train,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+"Chất lượng sản phẩm tuyệt vời, sp đúng mô tả.",positive,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+Anh/chị là giảng viên tuyệt vời nhất mà tôi từng gặp.,positive,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+"giảng dạy nhiệt tình , vui vẻ .",positive,UIT-VSFC,train,Giữ nhãn tạm thời,,
+"giảng viên tận tâm , nhiệt huyết trong giảng dạy .",positive,UIT-VSFC,train,Giữ nhãn tạm thời,,
+"Giảng viên đề cao chất lượng giảng dạy hơn là kết quả thi, giúp học tập thực sự có ý nghĩa.",positive,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+thầy dạy hay dễ hiểu vui tính colonsmilesmile .,positive,UIT-VSFC,train,Giữ nhãn tạm thời,,
+"Hàng rẽ, đẹp, Đáng Đồng Tiền.",positive,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+có cho làm bài tập mỗi buổi .,positive,UIT-VSFC,train,Đề xuất xem lại,neutral,"Mô tả tần suất làm bài tập, tùy quy ước của đề bài."
+"hay giải theo cách của mình , chưa giải thích được nhiều thắc mắc của sinh viên .",positive,UIT-VSFC,test,Đề xuất xem lại,negative,Nêu điểm chưa giải thích thắc mắc.
+thầy giảng bài hay và rất dễ hiểu .,positive,UIT-VSFC,train,Giữ nhãn tạm thời,,
+Chị shipper nhiệt tình Chất lượng sản phẩm tuyệt vời.,positive,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+Sẽ mua tiếp nếu shop có mẫu nào mới.,positive,Vietnamese-SA-dataset,valid,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+Chị ấy luôn nở nụ cười và truyền năng lượng tích cực cho mọi người.,positive,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+"thân thiện , vui vẻ .",positive,UIT-VSFC,train,Giữ nhãn tạm thời,,
+phương pháp dạy hợp lý và dễ hiểu .,positive,UIT-VSFC,test,Giữ nhãn tạm thời,,
+- Thương shop gì đâu luôn á.,positive,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,
+Đóng gói sản phẩm rất đẹp và chắc chắn Đóng gói sản phẩm rất đẹp và chắc chắn Shop phục vụ rất tốt Rất đáng tiền Thời gian giao hàng rất nhanh......Nhưng nếu mua lên giảm size đi 1 sai ví dụ định mua 41 thì nên mua bốn 40 vì dáng dày rất rộng ❤️💙💛💚🧡💜🖤.,positive,Vietnamese-SA-dataset,valid,Cần đối chiếu ngữ cảnh,,"Câu mô tả, góp ý hoặc có nhiều ý trái chiều. Đối chiếu quy tắc gán nhãn của nguồn."
+"cô rất rất nhiệt tình và tận tâm , sẵn sàng giải thích các vấn đề thắc mắc cho sinh viên .",positive,UIT-VSFC,train,Giữ nhãn tạm thời,,
+"cô dễ thương , giảng dễ hiểu và tận tình .",positive,UIT-VSFC,test,Giữ nhãn tạm thời,,
+"hòa đồng , vui vẻ và biết tiếp thu ý kiến sinh viên .",positive,UIT-VSFC,train,Giữ nhãn tạm thời,,
+"thầy tận tâm , giảng rất dễ hiểu .",positive,UIT-VSFC,train,Giữ nhãn tạm thời,,
+"Các phòng học và phòng thực hành đều được sắp xếp và bố trí một cách khoa học và tiện ích, giúp cho sinh viên có thể học tập và thực hành một cách tốt nhất.",positive,Vietnamese-SA-dataset,train,Giữ nhãn tạm thời,,

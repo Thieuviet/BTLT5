@@ -1,0 +1,7 @@
+﻿source,split,quantity
+UIT-VSFC,test,3157
+UIT-VSFC,train,11259
+UIT-VSFC,valid,1567
+Vietnamese-SA-dataset,test,2347
+Vietnamese-SA-dataset,train,18768
+Vietnamese-SA-dataset,valid,2346

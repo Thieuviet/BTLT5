@@ -1,0 +1,5 @@
+﻿file,source,split,rows_raw,rows_accepted,rows_rejected
+UIT-VSFC_train.csv,https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback,train,11426,11426,0
+UIT-VSFC_valid.csv,https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback,valid,1584,1583,1
+UIT-VSFC_test.csv,https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback,test,3166,3166,0
+data_m.csv,https://huggingface.co/datasets/h-i-e-u/vietnamese-SA-dataset,unspecified,24351,24316,35

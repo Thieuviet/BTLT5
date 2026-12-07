@@ -1,0 +1,5 @@
+﻿name,file,source,split,license,rows,missing_text,missing_label,duplicate_text_label,average_words
+UIT-VSFC,UIT-VSFC_train.csv,https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback,train,Chưa xác minh,11426,0,0,0,14.31
+UIT-VSFC,UIT-VSFC_valid.csv,https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback,valid,Chưa xác minh,1584,1,1,0,13.66
+UIT-VSFC,UIT-VSFC_test.csv,https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback,test,Chưa xác minh,3166,0,0,0,14.22
+Vietnamese-SA-dataset,data_m.csv,https://huggingface.co/datasets/h-i-e-u/vietnamese-SA-dataset,unspecified,MIT (theo thông tin khai báo trên Hugging Face),24351,0,0,0,12.18

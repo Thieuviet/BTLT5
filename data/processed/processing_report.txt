@@ -1,0 +1,36 @@
+BÁO CÁO XỬ LÝ DỮ LIỆU 
+
+TỔNG QUAN
+Tổng số dòng đọc được: 40527
+Số dòng hợp lệ cuối cùng: 39444
+Dòng thiếu/không hợp lệ: 36
+Dòng trùng lặp: 617
+Dòng có nhãn mâu thuẫn: 430
+Dòng trùng giữa hai nguồn: 0
+
+PHÂN BỐ NHÃN CUỐI CÙNG
+label
+negative    16246
+positive    15758
+neutral      7440
+
+PHÂN BỐ THEO NGUỒN VÀ TẬP
+source                 split
+UIT-VSFC               test      3157
+                       train    11259
+                       valid     1567
+Vietnamese-SA-dataset  test      2347
+                       train    18768
+                       valid     2346
+
+CÁC BƯỚC ĐÃ THỰC HIỆN
+1. Đọc và tìm hiểu dữ liệu gốc.
+2. Kiểm tra cột, dữ liệu thiếu và phân bố nhãn.
+3. Chuẩn hóa Unicode, loại URL/HTML/ký tự ẩn và khoảng trắng thừa.
+4. Chuẩn hóa nhãn về positive, negative, neutral.
+5. Tạo text_processed để sử dụng cho mô hình.
+6. Loại dòng rỗng/nhãn không hợp lệ; lưu lý do.
+7. Kiểm tra trùng lặp và nhãn mâu thuẫn.
+8. Chia Vietnamese-SA-dataset theo tỷ lệ 80/10/10, stratify theo nhãn.
+9. Tạo mẫu để kiểm tra nhãn thủ công.
+10. Xuất dữ liệu, thống kê và biểu đồ.

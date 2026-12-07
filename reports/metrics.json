@@ -1,0 +1,165 @@
+{
+  "review_threshold": 0.8469724059457191,
+  "review_evaluation": {
+    "flagged": 1031,
+    "flagged_errors": 475,
+    "other_errors": 548
+  },
+  "model": "TF-IDF từ + ký tự · Logistic Regression cân bằng",
+  "sklearn": "1.8.0",
+  "validation": [
+    {
+      "name": "Dự đoán nhãn phổ biến nhất",
+      "accuracy": 0.40557117301303347,
+      "macro_f1": 0.19236363636363638
+    },
+    {
+      "name": "TF-IDF từ · Logistic Regression",
+      "accuracy": 0.8004088934321493,
+      "macro_f1": 0.738621149531013
+    },
+    {
+      "name": "TF-IDF từ · Linear SVM",
+      "accuracy": 0.7991311014566829,
+      "macro_f1": 0.7354051564827019
+    },
+    {
+      "name": "TF-IDF từ · Linear SVM cân bằng",
+      "accuracy": 0.7942754919499105,
+      "macro_f1": 0.7422319512897845
+    },
+    {
+      "name": "TF-IDF từ · Linear SVM cân bằng C=0.25",
+      "accuracy": 0.801942243802709,
+      "macro_f1": 0.7480692886844107
+    },
+    {
+      "name": "TF-IDF từ · Linear SVM cân bằng C=2",
+      "accuracy": 0.7876309736774854,
+      "macro_f1": 0.7351446153039437
+    },
+    {
+      "name": "TF-IDF từ · Logistic Regression cân bằng",
+      "accuracy": 0.7970866342959366,
+      "macro_f1": 0.7557405219252219
+    },
+    {
+      "name": "TF-IDF từ + ký tự · Logistic Regression",
+      "accuracy": 0.8029644773830821,
+      "macro_f1": 0.747879033538764
+    },
+    {
+      "name": "TF-IDF từ + ký tự · Linear SVM",
+      "accuracy": 0.7996422182468694,
+      "macro_f1": 0.742274598892489
+    },
+    {
+      "name": "TF-IDF từ + ký tự · Linear SVM cân bằng",
+      "accuracy": 0.7981088678763097,
+      "macro_f1": 0.749077153509873
+    },
+    {
+      "name": "TF-IDF từ + ký tự · Linear SVM cân bằng C=0.25",
+      "accuracy": 0.8052645029389215,
+      "macro_f1": 0.7549297483477445
+    },
+    {
+      "name": "TF-IDF từ + ký tự · Linear SVM cân bằng C=2",
+      "accuracy": 0.7896754408382315,
+      "macro_f1": 0.7403398009460959
+    },
+    {
+      "name": "TF-IDF từ + ký tự · Logistic Regression cân bằng",
+      "accuracy": 0.7993866598517761,
+      "macro_f1": 0.7566820351178408
+    }
+  ],
+  "splits": {
+    "train": {
+      "positive": 11805,
+      "negative": 12368,
+      "neutral": 5854
+    },
+    "valid": {
+      "negative": 1587,
+      "positive": 1581,
+      "neutral": 745
+    },
+    "test": {
+      "positive": 2372,
+      "negative": 2291,
+      "neutral": 841
+    }
+  },
+  "test": {
+    "accuracy": 0.8141351744186046,
+    "macro_f1": 0.7524488722594055
+  },
+  "by_source": {
+    "UIT-VSFC": {
+      "samples": 3157,
+      "accuracy": 0.8815331010452961,
+      "macro_f1": 0.707125017110632
+    },
+    "Vietnamese-SA-dataset": {
+      "samples": 2347,
+      "accuracy": 0.7234767788666383,
+      "macro_f1": 0.7153835510293644
+    }
+  },
+  "per_label": {
+    "negative": {
+      "precision": 0.8481917577796467,
+      "recall": 0.8804015713662157,
+      "f1-score": 0.8639965731420004,
+      "support": 2291.0
+    },
+    "neutral": {
+      "precision": 0.5174825174825175,
+      "recall": 0.5279429250891795,
+      "f1-score": 0.5226603884638023,
+      "support": 841.0
+    },
+    "positive": {
+      "precision": 0.890652557319224,
+      "recall": 0.851602023608769,
+      "f1-score": 0.8706896551724138,
+      "support": 2372.0
+    },
+    "accuracy": 0.8141351744186046,
+    "macro avg": {
+      "precision": 0.7521089441937961,
+      "recall": 0.7533155066880547,
+      "f1-score": 0.7524488722594055,
+      "support": 5504.0
+    },
+    "weighted avg": {
+      "precision": 0.8159589353628575,
+      "recall": 0.8141351744186046,
+      "f1-score": 0.8147255446648523,
+      "support": 5504.0
+    }
+  },
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "confusion_matrix": [
+    [
+      2017,
+      213,
+      61
+    ],
+    [
+      210,
+      444,
+      187
+    ],
+    [
+      151,
+      201,
+      2020
+    ]
+  ]
+}
